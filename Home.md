@@ -1,9 +1,9 @@
-Welcome to the EcoTechRevolution wiki!
+# Welcome to the EcoTechRevolution wiki!
 
 **Understanding E-Waste: A Growing Challenge in South Sudan**
 **What is E-Waste?** Electronic waste, or e-waste, refers to discarded electrical or electronic devices. Think of all the gadgets you’ve replaced over the years—old mobile phones, computers, and even that fridge that conked out. As we upgrade to the latest tech, more and more of these items end up as waste, creating a huge environmental problem.
 
-**Examples of E-Waste:**
+## **Examples of E-Waste:**
 
 **_Mobile Phones and Computers_**: These are the most common forms of e-waste, often discarded when newer models come out.
 
@@ -13,7 +13,7 @@ _**Household Appliances:**_ Old refrigerators, washing machines, and microwaves 
 
 **Dangers of E-Waste:** E-waste contains harmful substances like lead, mercury, and cadmium, which can have severe environmental and health impacts. When improperly disposed of, these toxic chemicals can seep into the soil, water, and air, posing serious risks to both humans and wildlife. Imagine a community where the water is undrinkable and the soil is too contaminated to grow food—that's the potential reality of unchecked e-waste.
 
-**Management Skills:**
+## **Management Skills:**
 
 ***_ Recycling:_** Properly recycling e-waste involves breaking down electronic devices and safely extracting valuable materials like gold and copper.
 
@@ -33,6 +33,6 @@ _**Household Appliances:**_ Old refrigerators, washing machines, and microwaves 
 
 4. Individuals: Properly disposing of electronic devices, supporting e-waste recycling programs, and choosing to repair or donate electronics rather than discarding them.
 
-**Conclusion:**
+## **Conclusion:**
 Tackling e-waste in South Sudan requires a collective effort. By adopting responsible e-waste management practices and working together, we can mitigate the environmental and social impacts of our tech habits, creating a healthier and more sustainable future.
 
