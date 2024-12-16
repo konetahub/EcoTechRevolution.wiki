@@ -1,0 +1,1 @@
+(C) Copyright Koneta Hub 2024
